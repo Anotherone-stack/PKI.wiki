@@ -27,7 +27,7 @@ and intelligent device lifecycle management.
 <br/><br/>
 
 <sub>
-© 2026 Your Company. All rights reserved.
+© 2027 Your Company. All rights reserved.
 <br/>
 Built on Security. Powered by Trust.
 </sub>
